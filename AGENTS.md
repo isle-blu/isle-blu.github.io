@@ -17,9 +17,7 @@ Quartz v5 기반 디지털 가든. 로컬 전용 블로그 vault(`/Users/dingdin
 
 ## 디자인
 - 방향: tech 블로그 느낌, 다크모드 지원
-- 컬러 팔레트: Midnight Navy 확정
-  - darkMode: light #10131a / lightgray #232838 / gray #4b5468 / darkgray #c7cdda / dark #eef1f7 / secondary #5b7fd9 / tertiary #8aa0c9 / secondaryLight #2f4c8f
-  - lightMode: 같은 톤 대비 반전
+- 컬러 팔레트: Midnight Navy 확정 (값은 Quartz 설정 파일에 있음)
 - 코드 폰트: IBM Plex Mono 유지
 
 ## graph 플러그인 버그
@@ -27,7 +25,7 @@ Quartz v5 기반 디지털 가든. 로컬 전용 블로그 vault(`/Users/dingdin
 - 업스트림 PR #5 (enihsyou)가 이미 같은 원인 fix, 머지 대기 중 — 머지 확인 후 별도 벤더링 불필요할 수 있음
 - 머지 전까지 필요하면 vendor/quartz-plugins/graph에 패치 버전 로컬 경로로 재벤더링
 
-## Codex 역할 범위
+## 에이전트 역할 범위
 1. **오류 탐색** — 빌드 에러, 설정 오류, 플러그인 충돌 디버깅
 2. **디자인** — 색상, 폰트, 레이아웃 등 theme 관련 작업
 
