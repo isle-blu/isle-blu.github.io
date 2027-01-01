@@ -1,17 +1,10 @@
-# Quartz v5
+# isle-blu
 
-> “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
+https://isle-blu.github.io 의 글과 설정이다. [Quartz](https://quartz.jzhao.xyz)로 만든다.
 
-Quartz is a set of tools that helps you publish your [digital garden](https://jzhao.xyz/posts/networked-thought) and notes as a website for free.
+```shell
+scripts/quartz.sh serve   # http://localhost:8080 미리보기
+scripts/quartz.sh build   # public/에 빌드
+```
 
-🔗 Read the documentation and get started: https://quartz.jzhao.xyz/
-
-[Join the Discord Community](https://discord.gg/cRFFHYye7t)
-
-## Sponsors
-
-<p align="center">
-  <a href="https://github.com/sponsors/jackyzha0">
-    <img src="https://cdn.jsdelivr.net/gh/jackyzha0/jackyzha0/sponsorkit/sponsors.svg" />
-  </a>
-</p>
+Node.js 22.22 이상이 필요하다. 구조와 작업 규칙은 [AGENTS.md](AGENTS.md)에 있다.

@@ -1,0 +1,99 @@
+@use "./variables.scss" as *;
+
+// 이 파일은 빌드할 때 Quartz의 quartz/styles/custom.scss로 복사된다.
+// Quartz 원본 스타일은 고치지 않고 여기서 덮어쓴다.
+
+// 왼쪽 사이드바 접기 (plugins/sidebar-toggle과 함께 동작)
+.page > #quartz-body {
+  transition: grid-template-columns 0.2s ease;
+}
+
+:root[data-sidebar-collapsed="true"] {
+  & .page > #quartz-body {
+    @media all and ($desktop) {
+      grid-template-columns: 7.5rem auto #{$sidePanelWidth};
+    }
+    @media all and ($tablet) {
+      grid-template-columns: 7.5rem auto;
+    }
+
+    & .sidebar.left {
+      @media all and not ($mobile) {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+
+        & > *:not(.page-title):not(:has(.left-nav-toggle)) {
+          display: none;
+        }
+
+        & > .flex-component:has(.left-nav-toggle) {
+          flex-direction: column !important;
+        }
+      }
+    }
+  }
+}
+
+.page > #quartz-body .sidebar.left {
+  transition: padding 0.2s ease;
+}
+
+// 콜아웃 색
+.callout[data-callout="quote"] {
+  --bg: color-mix(in srgb, var(--secondary) 10%, transparent);
+}
+
+:root[saved-theme="dark"] .callout {
+  &[data-callout] {
+    --color: #68a0ff;
+    --bg: #448aff26;
+  }
+
+  &[data-callout="abstract"] {
+    --color: #00b0ff;
+    --bg: #00b0ff26;
+  }
+
+  &[data-callout="info"],
+  &[data-callout="todo"] {
+    --color: #00b8d4;
+    --bg: #00b8d426;
+  }
+
+  &[data-callout="tip"] {
+    --color: #00bfa5;
+    --bg: #00bfa526;
+  }
+
+  &[data-callout="success"] {
+    --color: #0ab781;
+    --bg: #09ad7a26;
+  }
+
+  &[data-callout="question"] {
+    --color: #dba642;
+    --bg: #dba64226;
+  }
+
+  &[data-callout="warning"] {
+    --color: #dd8e4b;
+    --bg: #db894226;
+  }
+
+  &[data-callout="failure"],
+  &[data-callout="danger"],
+  &[data-callout="bug"] {
+    --color: #e78282;
+    --bg: #db424226;
+  }
+
+  &[data-callout="example"] {
+    --color: #b392d7;
+    --bg: #7a43b526;
+  }
+
+  &[data-callout="quote"] {
+    --color: var(--secondary);
+    --bg: color-mix(in srgb, var(--secondary) 15%, transparent);
+  }
+}
